@@ -1,0 +1,1515 @@
+{
+ "node-001": {
+  "node": {
+   "id": "node-001",
+   "name": "知识点_1",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/4eb79ff2d1.pptx",
+     "resourcesName": "示例课件_4eb79ff2d1.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3650829",
+     "resourcesUid": "uid-1c67c70d82"
+    }
+   }
+  ]
+ },
+ "node-002": {
+  "node": {
+   "id": "node-002",
+   "name": "知识点_2",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/4eb79ff2d1.pptx",
+     "resourcesName": "示例课件_4eb79ff2d1.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3650829",
+     "resourcesUid": "uid-f2f40d9daf"
+    }
+   }
+  ]
+ },
+ "node-003": {
+  "node": {
+   "id": "node-003",
+   "name": "知识点_3",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/4eb79ff2d1.pptx",
+     "resourcesName": "示例课件_4eb79ff2d1.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3650829",
+     "resourcesUid": "uid-f78b4a1082"
+    }
+   }
+  ]
+ },
+ "node-004": {
+  "node": {
+   "id": "node-004",
+   "name": "知识点_4",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/4eb79ff2d1.pptx",
+     "resourcesName": "示例课件_4eb79ff2d1.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3650829",
+     "resourcesUid": "uid-994d3b85e3"
+    }
+   }
+  ]
+ },
+ "node-005": {
+  "node": {
+   "id": "node-005",
+   "name": "知识点_5",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/4eb79ff2d1.pptx",
+     "resourcesName": "示例课件_4eb79ff2d1.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3650829",
+     "resourcesUid": "uid-8950436ae6"
+    }
+   }
+  ]
+ },
+ "node-006": {
+  "node": {
+   "id": "node-006",
+   "name": "知识点_6",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/4eb79ff2d1.pptx",
+     "resourcesName": "示例课件_4eb79ff2d1.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3650829",
+     "resourcesUid": "uid-c158afa5c7"
+    }
+   }
+  ]
+ },
+ "node-007": {
+  "node": {
+   "id": "node-007",
+   "name": "知识点_7",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/4eb79ff2d1.pptx",
+     "resourcesName": "示例课件_4eb79ff2d1.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3650829",
+     "resourcesUid": "uid-248fed2293"
+    }
+   }
+  ]
+ },
+ "node-008": {
+  "node": {
+   "id": "node-008",
+   "name": "知识点_8",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/4eb79ff2d1.pptx",
+     "resourcesName": "示例课件_4eb79ff2d1.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3650829",
+     "resourcesUid": "uid-57d9cb808f"
+    }
+   }
+  ]
+ },
+ "node-009": {
+  "node": {
+   "id": "node-009",
+   "name": "知识点_9",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/4eb79ff2d1.pptx",
+     "resourcesName": "示例课件_4eb79ff2d1.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3650829",
+     "resourcesUid": "uid-6b3a544747"
+    }
+   }
+  ]
+ },
+ "node-010": {
+  "node": {
+   "id": "node-010",
+   "name": "知识点_10",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/4eb79ff2d1.pptx",
+     "resourcesName": "示例课件_4eb79ff2d1.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3650829",
+     "resourcesUid": "uid-469aeb7ffc"
+    }
+   }
+  ]
+ },
+ "node-011": {
+  "node": {
+   "id": "node-011",
+   "name": "知识点_11",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/4eb79ff2d1.pptx",
+     "resourcesName": "示例课件_4eb79ff2d1.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3650829",
+     "resourcesUid": "uid-b3cb2bef1c"
+    }
+   }
+  ]
+ },
+ "node-012": {
+  "node": {
+   "id": "node-012",
+   "name": "知识点_12",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/f36519f9d9.pptx",
+     "resourcesName": "示例课件_f36519f9d9.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1584983",
+     "resourcesUid": "uid-a9e5785e9a"
+    }
+   }
+  ]
+ },
+ "node-013": {
+  "node": {
+   "id": "node-013",
+   "name": "知识点_13",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/f36519f9d9.pptx",
+     "resourcesName": "示例课件_f36519f9d9.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1584983",
+     "resourcesUid": "uid-500067897e"
+    }
+   }
+  ]
+ },
+ "node-014": {
+  "node": {
+   "id": "node-014",
+   "name": "知识点_14",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/f36519f9d9.pptx",
+     "resourcesName": "示例课件_f36519f9d9.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1584983",
+     "resourcesUid": "uid-a434e1486d"
+    }
+   }
+  ]
+ },
+ "node-015": {
+  "node": {
+   "id": "node-015",
+   "name": "知识点_15",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/f36519f9d9.pptx",
+     "resourcesName": "示例课件_f36519f9d9.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1584983",
+     "resourcesUid": "uid-bc38fe0018"
+    }
+   }
+  ]
+ },
+ "node-016": {
+  "node": {
+   "id": "node-016",
+   "name": "知识点_16",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/f36519f9d9.pptx",
+     "resourcesName": "示例课件_f36519f9d9.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1584983",
+     "resourcesUid": "uid-32486249ce"
+    }
+   }
+  ]
+ },
+ "node-017": {
+  "node": {
+   "id": "node-017",
+   "name": "知识点_17",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-c0f038464b"
+    }
+   }
+  ]
+ },
+ "node-018": {
+  "node": {
+   "id": "node-018",
+   "name": "知识点_18",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-97ff9bd29e"
+    }
+   }
+  ]
+ },
+ "node-019": {
+  "node": {
+   "id": "node-019",
+   "name": "知识点_19",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-922b8b94bd"
+    }
+   }
+  ]
+ },
+ "node-020": {
+  "node": {
+   "id": "node-020",
+   "name": "知识点_20",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-1d0e195db0"
+    }
+   }
+  ]
+ },
+ "node-021": {
+  "node": {
+   "id": "node-021",
+   "name": "知识点_21",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-0c1af1718c"
+    }
+   }
+  ]
+ },
+ "node-022": {
+  "node": {
+   "id": "node-022",
+   "name": "知识点_22",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-1eee12d1f8"
+    }
+   }
+  ]
+ },
+ "node-023": {
+  "node": {
+   "id": "node-023",
+   "name": "知识点_23",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-3726a1097d"
+    }
+   }
+  ]
+ },
+ "node-024": {
+  "node": {
+   "id": "node-024",
+   "name": "知识点_24",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-608dbcc2ec"
+    }
+   }
+  ]
+ },
+ "node-025": {
+  "node": {
+   "id": "node-025",
+   "name": "知识点_25",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-f5a4f0856c"
+    }
+   }
+  ]
+ },
+ "node-026": {
+  "node": {
+   "id": "node-026",
+   "name": "知识点_26",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-a7ee6be587"
+    }
+   }
+  ]
+ },
+ "node-027": {
+  "node": {
+   "id": "node-027",
+   "name": "知识点_27",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-cdca79c537"
+    }
+   }
+  ]
+ },
+ "node-028": {
+  "node": {
+   "id": "node-028",
+   "name": "知识点_28",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-abca9b0d15"
+    }
+   }
+  ]
+ },
+ "node-029": {
+  "node": {
+   "id": "node-029",
+   "name": "知识点_29",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/1af333e55c.pptx",
+     "resourcesName": "示例课件_1af333e55c.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2211285",
+     "resourcesUid": "uid-feb2685165"
+    }
+   },
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/2266be1e6c.mp4",
+     "resourcesName": "示例课件_2266be1e6c.mp4",
+     "resourcesSuffix": "mp4",
+     "resourcesSize": "84632551",
+     "resourcesUid": "uid-59e54d1021"
+    }
+   }
+  ]
+ },
+ "node-030": {
+  "node": {
+   "id": "node-030",
+   "name": "知识点_30",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/db3785d5db.pptx",
+     "resourcesName": "示例课件_db3785d5db.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3896951",
+     "resourcesUid": "uid-bfa2266339"
+    }
+   }
+  ]
+ },
+ "node-031": {
+  "node": {
+   "id": "node-031",
+   "name": "知识点_31",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/db3785d5db.pptx",
+     "resourcesName": "示例课件_db3785d5db.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3896951",
+     "resourcesUid": "uid-f4298ea16d"
+    }
+   }
+  ]
+ },
+ "node-032": {
+  "node": {
+   "id": "node-032",
+   "name": "知识点_32",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/db3785d5db.pptx",
+     "resourcesName": "示例课件_db3785d5db.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3896951",
+     "resourcesUid": "uid-29937a8e6b"
+    }
+   }
+  ]
+ },
+ "node-033": {
+  "node": {
+   "id": "node-033",
+   "name": "知识点_33",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/db3785d5db.pptx",
+     "resourcesName": "示例课件_db3785d5db.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3896951",
+     "resourcesUid": "uid-59002cc68d"
+    }
+   }
+  ]
+ },
+ "node-034": {
+  "node": {
+   "id": "node-034",
+   "name": "知识点_34",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/db3785d5db.pptx",
+     "resourcesName": "示例课件_db3785d5db.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3896951",
+     "resourcesUid": "uid-f9d0903503"
+    }
+   }
+  ]
+ },
+ "node-035": {
+  "node": {
+   "id": "node-035",
+   "name": "知识点_35",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/f8c16b7eec.pptx",
+     "resourcesName": "示例课件_f8c16b7eec.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "11060411",
+     "resourcesUid": "uid-96fe1468e8"
+    }
+   },
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/2f267cce95.mp4",
+     "resourcesName": "示例课件_2f267cce95.mp4",
+     "resourcesSuffix": "mp4",
+     "resourcesSize": "1022909607",
+     "resourcesUid": "uid-3972b9a8d6"
+    }
+   }
+  ]
+ },
+ "node-036": {
+  "node": {
+   "id": "node-036",
+   "name": "知识点_36",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/f8c16b7eec.pptx",
+     "resourcesName": "示例课件_f8c16b7eec.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "11060411",
+     "resourcesUid": "uid-106489ecdd"
+    }
+   },
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/2f267cce95.mp4",
+     "resourcesName": "示例课件_2f267cce95.mp4",
+     "resourcesSuffix": "mp4",
+     "resourcesSize": "1022909607",
+     "resourcesUid": "uid-9f873c6c4e"
+    }
+   }
+  ]
+ },
+ "node-037": {
+  "node": {
+   "id": "node-037",
+   "name": "知识点_37",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/f8c16b7eec.pptx",
+     "resourcesName": "示例课件_f8c16b7eec.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "11060411",
+     "resourcesUid": "uid-ef375a09a6"
+    }
+   },
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/2f267cce95.mp4",
+     "resourcesName": "示例课件_2f267cce95.mp4",
+     "resourcesSuffix": "mp4",
+     "resourcesSize": "1022909607",
+     "resourcesUid": "uid-cc1f3cbed7"
+    }
+   }
+  ]
+ },
+ "node-038": {
+  "node": {
+   "id": "node-038",
+   "name": "知识点_38",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/db3785d5db.pptx",
+     "resourcesName": "示例课件_db3785d5db.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3896951",
+     "resourcesUid": "uid-90bb5d1156"
+    }
+   }
+  ]
+ },
+ "node-039": {
+  "node": {
+   "id": "node-039",
+   "name": "知识点_39",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/db3785d5db.pptx",
+     "resourcesName": "示例课件_db3785d5db.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3896951",
+     "resourcesUid": "uid-f5f1489944"
+    }
+   }
+  ]
+ },
+ "node-040": {
+  "node": {
+   "id": "node-040",
+   "name": "知识点_40",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/db3785d5db.pptx",
+     "resourcesName": "示例课件_db3785d5db.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3896951",
+     "resourcesUid": "uid-a0f67e51c8"
+    }
+   }
+  ]
+ },
+ "node-041": {
+  "node": {
+   "id": "node-041",
+   "name": "知识点_41",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/db3785d5db.pptx",
+     "resourcesName": "示例课件_db3785d5db.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3896951",
+     "resourcesUid": "uid-9ca258bc08"
+    }
+   }
+  ]
+ },
+ "node-042": {
+  "node": {
+   "id": "node-042",
+   "name": "知识点_42",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/83219e5432.pptx",
+     "resourcesName": "示例课件_83219e5432.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "11306474",
+     "resourcesUid": "uid-598e17bab5"
+    }
+   },
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c4d8edc0ba.mp4",
+     "resourcesName": "示例课件_c4d8edc0ba.mp4",
+     "resourcesSuffix": "mp4",
+     "resourcesSize": "1031856055",
+     "resourcesUid": "uid-4ada239fe9"
+    }
+   }
+  ]
+ },
+ "node-043": {
+  "node": {
+   "id": "node-043",
+   "name": "知识点_43",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/83219e5432.pptx",
+     "resourcesName": "示例课件_83219e5432.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "11306474",
+     "resourcesUid": "uid-bcc78090b6"
+    }
+   },
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c4d8edc0ba.mp4",
+     "resourcesName": "示例课件_c4d8edc0ba.mp4",
+     "resourcesSuffix": "mp4",
+     "resourcesSize": "1031856055",
+     "resourcesUid": "uid-c3bb50d6f0"
+    }
+   }
+  ]
+ },
+ "node-044": {
+  "node": {
+   "id": "node-044",
+   "name": "知识点_44",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/83219e5432.pptx",
+     "resourcesName": "示例课件_83219e5432.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "11306474",
+     "resourcesUid": "uid-7a8ccd1178"
+    }
+   },
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c4d8edc0ba.mp4",
+     "resourcesName": "示例课件_c4d8edc0ba.mp4",
+     "resourcesSuffix": "mp4",
+     "resourcesSize": "1031856055",
+     "resourcesUid": "uid-fa83227c00"
+    }
+   }
+  ]
+ },
+ "node-045": {
+  "node": {
+   "id": "node-045",
+   "name": "知识点_45",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/83219e5432.pptx",
+     "resourcesName": "示例课件_83219e5432.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "11306474",
+     "resourcesUid": "uid-cfd08f2901"
+    }
+   },
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c4d8edc0ba.mp4",
+     "resourcesName": "示例课件_c4d8edc0ba.mp4",
+     "resourcesSuffix": "mp4",
+     "resourcesSize": "1031856055",
+     "resourcesUid": "uid-8387d99c62"
+    }
+   }
+  ]
+ },
+ "node-046": {
+  "node": {
+   "id": "node-046",
+   "name": "知识点_46",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/db3785d5db.pptx",
+     "resourcesName": "示例课件_db3785d5db.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3896951",
+     "resourcesUid": "uid-69486ea83f"
+    }
+   }
+  ]
+ },
+ "node-047": {
+  "node": {
+   "id": "node-047",
+   "name": "知识点_47",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/f4f75caf78.pptx",
+     "resourcesName": "示例课件_f4f75caf78.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2551047",
+     "resourcesUid": "uid-8fe3bb389c"
+    }
+   }
+  ]
+ },
+ "node-048": {
+  "node": {
+   "id": "node-048",
+   "name": "知识点_48",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/f4f75caf78.pptx",
+     "resourcesName": "示例课件_f4f75caf78.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2551047",
+     "resourcesUid": "uid-11d13332c4"
+    }
+   }
+  ]
+ },
+ "node-049": {
+  "node": {
+   "id": "node-049",
+   "name": "知识点_49",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/f4f75caf78.pptx",
+     "resourcesName": "示例课件_f4f75caf78.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2551047",
+     "resourcesUid": "uid-706373c7e4"
+    }
+   }
+  ]
+ },
+ "node-050": {
+  "node": {
+   "id": "node-050",
+   "name": "知识点_50",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/f4f75caf78.pptx",
+     "resourcesName": "示例课件_f4f75caf78.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2551047",
+     "resourcesUid": "uid-2d8fd74307"
+    }
+   }
+  ]
+ },
+ "node-051": {
+  "node": {
+   "id": "node-051",
+   "name": "知识点_51",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/683ab2f440.pptx",
+     "resourcesName": "示例课件_683ab2f440.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2602380",
+     "resourcesUid": "uid-44f2967bc2"
+    }
+   }
+  ]
+ },
+ "node-052": {
+  "node": {
+   "id": "node-052",
+   "name": "知识点_52",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/683ab2f440.pptx",
+     "resourcesName": "示例课件_683ab2f440.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2602380",
+     "resourcesUid": "uid-f2e413de86"
+    }
+   }
+  ]
+ },
+ "node-053": {
+  "node": {
+   "id": "node-053",
+   "name": "知识点_53",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/683ab2f440.pptx",
+     "resourcesName": "示例课件_683ab2f440.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2602380",
+     "resourcesUid": "uid-bae51b5fdf"
+    }
+   }
+  ]
+ },
+ "node-054": {
+  "node": {
+   "id": "node-054",
+   "name": "知识点_54",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/683ab2f440.pptx",
+     "resourcesName": "示例课件_683ab2f440.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2602380",
+     "resourcesUid": "uid-aa291d1c92"
+    }
+   }
+  ]
+ },
+ "node-055": {
+  "node": {
+   "id": "node-055",
+   "name": "知识点_55",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/0ec788d2d2.pptx",
+     "resourcesName": "示例课件_0ec788d2d2.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1976552",
+     "resourcesUid": "uid-76624d1b36"
+    }
+   }
+  ]
+ },
+ "node-056": {
+  "node": {
+   "id": "node-056",
+   "name": "知识点_56",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/0ec788d2d2.pptx",
+     "resourcesName": "示例课件_0ec788d2d2.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1976552",
+     "resourcesUid": "uid-15437c76da"
+    }
+   }
+  ]
+ },
+ "node-057": {
+  "node": {
+   "id": "node-057",
+   "name": "知识点_57",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/0ec788d2d2.pptx",
+     "resourcesName": "示例课件_0ec788d2d2.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1976552",
+     "resourcesUid": "uid-2fb23d105e"
+    }
+   }
+  ]
+ },
+ "node-058": {
+  "node": {
+   "id": "node-058",
+   "name": "知识点_58",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/0ec788d2d2.pptx",
+     "resourcesName": "示例课件_0ec788d2d2.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1976552",
+     "resourcesUid": "uid-7ea60e49c0"
+    }
+   }
+  ]
+ },
+ "node-059": {
+  "node": {
+   "id": "node-059",
+   "name": "知识点_59",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/0ec788d2d2.pptx",
+     "resourcesName": "示例课件_0ec788d2d2.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1976552",
+     "resourcesUid": "uid-0c6f1eef91"
+    }
+   }
+  ]
+ },
+ "node-060": {
+  "node": {
+   "id": "node-060",
+   "name": "知识点_60",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/0ec788d2d2.pptx",
+     "resourcesName": "示例课件_0ec788d2d2.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1976552",
+     "resourcesUid": "uid-c383a3afc1"
+    }
+   }
+  ]
+ },
+ "node-061": {
+  "node": {
+   "id": "node-061",
+   "name": "知识点_61",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/0ec788d2d2.pptx",
+     "resourcesName": "示例课件_0ec788d2d2.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1976552",
+     "resourcesUid": "uid-728e1a8f7e"
+    }
+   }
+  ]
+ },
+ "node-062": {
+  "node": {
+   "id": "node-062",
+   "name": "知识点_62",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/0ec788d2d2.pptx",
+     "resourcesName": "示例课件_0ec788d2d2.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "1976552",
+     "resourcesUid": "uid-83a6778b7d"
+    }
+   }
+  ]
+ },
+ "node-063": {
+  "node": {
+   "id": "node-063",
+   "name": "知识点_63",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c23d82a9ef.pptx",
+     "resourcesName": "示例课件_c23d82a9ef.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2536463",
+     "resourcesUid": "uid-1f76c1c151"
+    }
+   }
+  ]
+ },
+ "node-064": {
+  "node": {
+   "id": "node-064",
+   "name": "知识点_64",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c23d82a9ef.pptx",
+     "resourcesName": "示例课件_c23d82a9ef.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2536463",
+     "resourcesUid": "uid-b485714780"
+    }
+   }
+  ]
+ },
+ "node-065": {
+  "node": {
+   "id": "node-065",
+   "name": "知识点_65",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c23d82a9ef.pptx",
+     "resourcesName": "示例课件_c23d82a9ef.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2536463",
+     "resourcesUid": "uid-ca1f4c5e96"
+    }
+   }
+  ]
+ },
+ "node-066": {
+  "node": {
+   "id": "node-066",
+   "name": "知识点_66",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c23d82a9ef.pptx",
+     "resourcesName": "示例课件_c23d82a9ef.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2536463",
+     "resourcesUid": "uid-2c1b0e2125"
+    }
+   }
+  ]
+ },
+ "node-067": {
+  "node": {
+   "id": "node-067",
+   "name": "知识点_67",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c23d82a9ef.pptx",
+     "resourcesName": "示例课件_c23d82a9ef.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2536463",
+     "resourcesUid": "uid-7a92445314"
+    }
+   }
+  ]
+ },
+ "node-068": {
+  "node": {
+   "id": "node-068",
+   "name": "知识点_68",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c23d82a9ef.pptx",
+     "resourcesName": "示例课件_c23d82a9ef.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2536463",
+     "resourcesUid": "uid-100fc30183"
+    }
+   }
+  ]
+ },
+ "node-069": {
+  "node": {
+   "id": "node-069",
+   "name": "知识点_69",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c23d82a9ef.pptx",
+     "resourcesName": "示例课件_c23d82a9ef.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2536463",
+     "resourcesUid": "uid-65b38e9b86"
+    }
+   }
+  ]
+ },
+ "node-070": {
+  "node": {
+   "id": "node-070",
+   "name": "知识点_70",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c23d82a9ef.pptx",
+     "resourcesName": "示例课件_c23d82a9ef.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2536463",
+     "resourcesUid": "uid-919d44f72a"
+    }
+   }
+  ]
+ },
+ "node-071": {
+  "node": {
+   "id": "node-071",
+   "name": "知识点_71",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c23d82a9ef.pptx",
+     "resourcesName": "示例课件_c23d82a9ef.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "2536463",
+     "resourcesUid": "uid-c7525f238a"
+    }
+   }
+  ]
+ },
+ "node-072": {
+  "node": {
+   "id": "node-072",
+   "name": "知识点_72",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c416d8b824.pptx",
+     "resourcesName": "示例课件_c416d8b824.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3029881",
+     "resourcesUid": "uid-657bd0ee16"
+    }
+   }
+  ]
+ },
+ "node-073": {
+  "node": {
+   "id": "node-073",
+   "name": "知识点_73",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": []
+ },
+ "node-074": {
+  "node": {
+   "id": "node-074",
+   "name": "知识点_74",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": [
+   {
+    "resourcesDetail": {
+     "resourcesUrl": "https://example.invalid/materials/c416d8b824.pptx",
+     "resourcesName": "示例课件_c416d8b824.pptx",
+     "resourcesSuffix": "pptx",
+     "resourcesSize": "3029881",
+     "resourcesUid": "uid-3abc85b9e5"
+    }
+   }
+  ]
+ },
+ "node-075": {
+  "node": {
+   "id": "node-075",
+   "name": "知识点_75",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": []
+ },
+ "node-076": {
+  "node": {
+   "id": "node-076",
+   "name": "知识点_76",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": []
+ },
+ "node-077": {
+  "node": {
+   "id": "node-077",
+   "name": "知识点_77",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": []
+ },
+ "node-078": {
+  "node": {
+   "id": "node-078",
+   "name": "知识点_78",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": []
+ },
+ "node-079": {
+  "node": {
+   "id": "node-079",
+   "name": "知识点_79",
+   "theme": "示例章节",
+   "sub": "default"
+  },
+  "resourceList": []
+ }
+}

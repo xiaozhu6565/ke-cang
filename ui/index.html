@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>课藏 · 课程资料归档助手</title>
+<style>
+  :root {
+    --bg: #f5f7fa; --card: #ffffff; --line: #e3e8ef; --text: #1f2937;
+    --muted: #6b7280; --blue: #2563eb; --blue-soft: #eff6ff; --green: #059669;
+    --green-soft: #ecfdf5; --amber: #d97706; --amber-soft: #fffbeb; --red: #dc2626;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 28px 40px; background: var(--bg); color: var(--text);
+    font: 14px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 6px; }
+  h1 { font-size: 22px; margin: 0; letter-spacing: .2px; }
+  .sub { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+  .pill { display: inline-flex; align-items: center; gap: 7px; padding: 5px 12px; border-radius: 999px;
+    font-size: 12px; font-weight: 600; background: var(--green-soft); color: var(--green); white-space: nowrap; }
+  .pill.busy { background: var(--amber-soft); color: var(--amber); }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+  .pill.busy .dot { animation: pulse 1s infinite; }
+  @keyframes pulse { 50% { opacity: .25; } }
+
+  .notice { background: var(--blue-soft); border: 1px solid #dbeafe; color: #1e40af;
+    border-radius: 10px; padding: 10px 14px; font-size: 12.5px; margin-bottom: 16px; }
+  .course-example { margin: 8px 0; }
+  .course-example img { display: block; width: 100%; height: auto; border-radius: 4px; }
+  .course-example figcaption { margin-top: 6px; }
+
+  .step { display: flex; gap: 14px; background: var(--card); border: 1px solid var(--line);
+    border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; box-shadow: 0 1px 2px rgba(16,24,40,.04); }
+  .step.done { border-color: #a7f3d0; }
+  .num { flex: 0 0 30px; height: 30px; border-radius: 50%; background: var(--blue-soft); color: var(--blue);
+    font-weight: 700; display: grid; place-items: center; font-size: 14px; }
+  .step.done .num { background: var(--green-soft); color: var(--green); }
+  .num.maint { background: #f3f4f6; color: var(--muted); font-size: 13px; }
+  .body { flex: 1; min-width: 0; }
+  .title { display: flex; align-items: center; gap: 10px; font-weight: 650; font-size: 15px; margin-bottom: 3px; }
+  .badge { font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: 6px; background: #f3f4f6; color: var(--muted); }
+  .badge.ok { background: var(--green-soft); color: var(--green); }
+  .desc { color: var(--muted); font-size: 12.5px; margin-bottom: 10px; }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  input[type=text], select {
+    flex: 1; min-width: 220px; padding: 8px 11px; border: 1px solid #d1d5db; border-radius: 8px;
+    font: inherit; font-size: 13px; background: #fff; color: var(--text);
+  }
+  input[type=text]:focus, select:focus { outline: 2px solid #bfdbfe; border-color: var(--blue); }
+  button {
+    padding: 8px 15px; border: 1px solid transparent; border-radius: 8px; font: inherit;
+    font-size: 13px; font-weight: 600; cursor: pointer; background: var(--blue); color: #fff;
+  }
+  button:hover:not(:disabled) { background: #1d4ed8; }
+  button.secondary { background: #fff; color: var(--text); border-color: #d1d5db; }
+  button.secondary:hover:not(:disabled) { background: #f9fafb; }
+  button.danger { background: #fff; color: var(--red); border-color: #fecaca; }
+  button.danger:hover:not(:disabled) { background: #fef2f2; }
+  button:disabled { opacity: .5; cursor: not-allowed; }
+  .hint { color: var(--muted); font-size: 12px; margin-top: 8px; }
+  .toolrow { display: flex; gap: 6px; flex-wrap: wrap; margin: 10px 0 8px; align-items: center; }
+  .toolrow button { padding: 4px 10px; font-size: 12px; font-weight: 500; }
+  .toolrow .count { margin-left: auto; font-size: 12px; color: var(--muted); }
+  .items { max-height: 230px; overflow: auto; border: 1px solid var(--line); border-radius: 8px; background: #fafbfc; }
+  .item { display: flex; align-items: center; gap: 9px; padding: 7px 10px; border-bottom: 1px solid #eef1f5;
+    cursor: pointer; font-size: 12.5px; }
+  .item:last-child { border-bottom: none; }
+  .item:hover { background: #f0f6ff; }
+  .item input { accent-color: var(--blue); flex: 0 0 auto; }
+  .item .fname { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .item .tag { font-size: 11px; padding: 1px 6px; border-radius: 5px; background: #e5e7eb; color: #4b5563; flex: 0 0 auto; }
+  .item .tag.pptx { background: #dbeafe; color: #1d4ed8; }
+  .item .tag.mp4 { background: #fef3c7; color: #b45309; }
+  .item .size { color: var(--muted); font-size: 11.5px; flex: 0 0 auto; min-width: 60px; text-align: right; }
+  .item .done-tag { color: var(--green); font-size: 11px; font-weight: 600; flex: 0 0 auto; }
+  .empty { padding: 18px; text-align: center; color: var(--muted); font-size: 12.5px; }
+
+  .stats { display: flex; gap: 18px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted);
+    background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 16px; margin-bottom: 14px; }
+  .stats b { color: var(--text); font-weight: 650; }
+
+  .logbox { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .loghead { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px;
+    border-bottom: 1px solid var(--line); font-weight: 650; font-size: 13px; }
+  .loghead .row { gap: 6px; }
+  .loghead button { padding: 4px 10px; font-size: 12px; }
+  pre { margin: 0; padding: 12px 14px; height: 190px; overflow: auto; background: #111827; color: #e5e7eb;
+    font: 12px/1.55 Consolas, "Courier New", monospace; white-space: pre-wrap; word-break: break-all; }
+  .le { display: block; }
+  .le.err { color: #fca5a5; }
+  .le.sys { color: #93c5fd; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>课藏 · 课程资料归档助手</h1>
+    <span id="status" class="pill"><span class="dot"></span><span id="statusText">空闲</span></span>
+  </header>
+  <div class="sub">用你自己的账号登录，仅归档获准下载和保存的课件与视频。</div>
+  <div class="notice">
+    <b>开始前</b>，先用平时的浏览器登录智慧树，打开你想归档的课程学习页，然后从地址栏复制完整网址。
+    <figure class="course-example">
+      <img src="/course-url-example.png" width="895" height="75" alt="智慧树 AI 智慧课程地址栏示例，图中的课程编号均为占位数字">
+      <figcaption><b>示例截图。</b>实际使用时，请复制自己课程地址栏里的完整网址。</figcaption>
+    </figure>
+    目前支持 <code>ai-smart-course-student-pro.zhihuishu.com</code> 上的 AI 智慧课程。
+    如果地址是 <code>studyvideoh5.zhihuishu.com</code>，当前版本暂不支持该课程页。
+  </div>
+  <div class="notice">首次使用请确保电脑已安装 <b>Node.js 22+</b> 与 <b>Chrome / Edge</b>（无需安装任何额外依赖包）。</div>
+
+  <div class="stats">
+    <span>课程 ID：<b id="stCourse">—</b></span>
+    <span>知识点：<b id="stNodes">0</b></span>
+    <span>去重资源：<b id="stResources">0</b></span>
+    <span>已下载文件：<b id="stDownloads">0</b></span>
+  </div>
+
+  <div class="step" id="card1">
+    <div class="num">1</div>
+    <div class="body">
+      <div class="title">打开课程页并登录 <span class="badge" id="b1">待开始</span></div>
+      <div class="desc">粘贴刚复制的课程网址，点击下方按钮。如果弹出的独立浏览器要求登录，请在里面扫码登录。</div>
+      <div class="row">
+        <input id="url" type="text" placeholder="https://ai-smart-course-student-pro.zhihuishu.com/learnPage/...">
+        <button id="btn1">打开浏览器并登录</button>
+      </div>
+      <div class="hint">如果登录后停在课程概览页，请先点开任意知识点。地址含 <code>/learnPage/</code> 时，再进行第 2 步。</div>
+    </div>
+  </div>
+
+  <div class="step" id="card2">
+    <div class="num">2</div>
+    <div class="body">
+      <div class="title">枚举知识点与资源 <span class="badge" id="b2">待开始</span></div>
+      <div class="desc">逐个打开课程知识点，读取页面已加载的资源直链并按链接去重；每查完一个就即时保存，随时可停，已查到的照样能下。</div>
+      <div class="row">
+        <button id="btn2">开始枚举</button>
+        <button id="btnStop" class="secondary" disabled>停止检测</button>
+      </div>
+      <div class="hint" id="hint2">大约每个知识点 3~5 秒；79 个知识点约需 4~6 分钟。中途停止后直接去第 3 步勾选已检测到的文件即可。</div>
+    </div>
+  </div>
+
+  <div class="step" id="card3">
+    <div class="num">3</div>
+    <div class="body">
+      <div class="title">自由选择并下载 <span class="badge" id="b3">待开始</span></div>
+      <div class="desc">勾选想下载的文件。下载时会检查可用的字节数和常见格式标记，服务端提供强 ETag 时可续传。</div>
+      <div id="items" class="items"><div class="empty">完成第 2 步（或中途停止）后，这里会列出已检测到的文件</div></div>
+      <div class="toolrow">
+        <button id="btnAll" class="secondary">全选</button>
+        <button id="btnNone" class="secondary">全不选</button>
+        <button id="btnPpt" class="secondary">仅 PPT</button>
+        <button id="btnMp4" class="secondary">仅视频</button>
+        <span class="count" id="selCount">已选 0 个</span>
+      </div>
+      <div class="row">
+        <button id="btn3">下载所选文件</button>
+        <button id="btnOpen" class="secondary">打开下载文件夹</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="step" id="cardCache">
+    <div class="num maint">清</div>
+    <div class="body">
+      <div class="title">缓存管理 <span class="badge" id="bCache">无缓存</span></div>
+      <div class="desc">清空本地登录态与检测结果（保留已下载文件）；清理后需重新扫码登录并重新检测。全部清空会连同已下载文件一起删除。</div>
+      <div class="row">
+        <button id="btnClearCache" class="secondary">清空登录态与检测缓存</button>
+        <button id="btnClearAll" class="danger">全部清空（含已下载文件）</button>
+      </div>
+      <div class="hint">双击项目根目录的 clear-cache.bat 也能执行同样操作。登录态保存在抓取用的独立浏览器里；若那个窗口还开着导致删不掉，先关掉它再点一次。界面自身的配置不含登录态，无需清理。</div>
+    </div>
+  </div>
+
+  <div class="logbox">
+    <div class="loghead">
+      <span>运行日志</span>
+      <div class="row">
+        <button id="btnClear" class="secondary">清空</button>
+        <button id="btnQuit" class="secondary">退出程序</button>
+      </div>
+    </div>
+    <pre id="log"></pre>
+  </div>
+</div>
+
+<meta name="ke-cang-token" content="__KE_CANG_TOKEN__">
+<script>
+const $ = (id) => document.getElementById(id);
+let lastLines = 0;
+let lastText = '';
+const pick = { selected: new Set(), key: '', ready: false };
+
+const token = document.querySelector('meta[name="ke-cang-token"]').content;
+try { localStorage.removeItem('ch_url'); } catch { /* 兼容禁用存储的浏览器 */ }
+
+function badge(id, text, ok) {
+  const el = $(id);
+  el.textContent = text;
+  el.className = 'badge' + (ok ? ' ok' : '');
+}
+function card(id, ok) { $(id).classList.toggle('done', !!ok); }
+
+async function api(path, body) {
+  const headers = { 'X-Ke-Cang-Token': token };
+  const options = body ? {
+    method: 'POST',
+    headers: { ...headers, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  } : { headers };
+  const r = await fetch(path, options);
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(d.error || ('HTTP ' + r.status));
+  return d;
+}
+
+async function run(steps) {
+  try { await api('/api/run', { steps }); }
+  catch (e) { appendLine('err', '启动失败：' + e.message); }
+  poll();
+}
+
+async function runDownload() {
+  const ids = [...pick.selected];
+  if (!ids.length) { alert('请先勾选至少一个文件'); return; }
+  try { await api('/api/download', { ids }); }
+  catch (e) { appendLine('err', '下载启动失败：' + e.message); }
+  poll();
+}
+
+function fmtSize(n) {
+  if (!n) return '';
+  if (n < 1048576) return (n / 1024).toFixed(0) + ' KB';
+  return (n / 1048576).toFixed(1) + ' MB';
+}
+
+function updateSelCount() {
+  $('selCount').textContent = `已选 ${pick.selected.size} 个`;
+}
+
+function renderItems(items) {
+  const key = JSON.stringify(items);
+  if (key === pick.key) return;
+  pick.key = key;
+  const box = $('items');
+  if (!items.length) {
+    pick.selected.clear();
+    pick.ready = false;
+    box.innerHTML = '<div class="empty">完成第 2 步（或中途停止）后，这里会列出已检测到的文件</div>';
+    updateSelCount();
+    return;
+  }
+  if (!pick.ready) { pick.selected = new Set(items.map((i) => i.id)); pick.ready = true; }
+  const ids = new Set(items.map((i) => i.id));
+  for (const id of [...pick.selected]) if (!ids.has(id)) pick.selected.delete(id);
+  box.innerHTML = '';
+  for (const it of items) {
+    const row = document.createElement('label');
+    row.className = 'item';
+    const cb = document.createElement('input');
+    cb.type = 'checkbox';
+    cb.value = it.id;
+    cb.checked = pick.selected.has(it.id);
+    cb.onchange = () => {
+      cb.checked ? pick.selected.add(it.id) : pick.selected.delete(it.id);
+      updateSelCount();
+    };
+    const name = document.createElement('span');
+    name.className = 'fname';
+    name.textContent = it.name;
+    name.title = it.name + (it.nodes && it.nodes.length ? `\n关联知识点：${it.nodes.join(' / ')}` : '');
+    const tag = document.createElement('span');
+    tag.className = 'tag ' + (it.suffix || '');
+    tag.textContent = (it.suffix || '?').toUpperCase();
+    const size = document.createElement('span');
+    size.className = 'size';
+    size.textContent = fmtSize(it.size);
+    row.append(cb, name, tag, size);
+    if (it.done) {
+      const done = document.createElement('span');
+      done.className = 'done-tag';
+      done.textContent = '✓ 已下载';
+      row.append(done);
+    }
+    box.append(row);
+  }
+  updateSelCount();
+}
+
+function setPick(filter) {
+  const items = (window.__items || []).filter(filter);
+  pick.selected = new Set(items.map((i) => i.id));
+  for (const cb of $('items').querySelectorAll('input[type=checkbox]')) {
+    cb.checked = pick.selected.has(cb.value);
+  }
+  updateSelCount();
+}
+
+function appendLine(kind, text) {
+  const span = document.createElement('span');
+  span.className = 'le ' + kind;
+  span.textContent = text + '\n';
+  $('log').appendChild(span);
+}
+
+function renderLog(lines) {
+  // 任务刚开始或清空时重建，否则只追加新增行
+  if (lines.length < lastLines) { $('log').innerHTML = ''; lastLines = 0; }
+  for (let i = lastLines; i < lines.length; i++) appendLine(lines[i].kind, lines[i].text);
+  lastLines = lines.length;
+  $('log').scrollTop = $('log').scrollHeight;
+}
+
+async function poll() {
+  try {
+    const s = await api('/api/state');
+    const d = s.data || {};
+    const busy = !!s.busy;
+    $('status').className = 'pill' + (busy ? ' busy' : '');
+    $('statusText').textContent = busy ? (`运行中：${s.step}（${s.stepIndex}/${s.stepTotal}）`) : '空闲';
+
+    $('stCourse').textContent = d.courseId ? (d.courseId + (d.classId ? ' / ' + d.classId : '')) : '—';
+    $('stNodes').textContent = d.nodes || 0;
+    $('stResources').textContent = d.resources || 0;
+    $('stDownloads').textContent = d.downloads || 0;
+
+    badge('b1', d.courseId ? '已选课程' : '待开始', !!d.courseId);
+    card('card1', !!d.courseId);
+    badge('b2', d.nodes ? `${d.nodes} 知识点 / ${d.resources} 资源${d.partial ? '（未完成）' : ''}` : '待开始', !!d.nodes);
+    card('card2', !!d.hasResourceList && !d.partial);
+    badge('b3', d.downloads ? `${d.downloads} 个文件` : (d.resources ? '可选文件' : '待开始'), !!d.downloads);
+    card('card3', !!d.downloads);
+    badge('bCache', d.cacheItems ? `${d.cacheItems} 项缓存` : '无缓存', false);
+
+    window.__items = d.items || [];
+    renderItems(window.__items);
+    for (const id of ['btn1','btn2','btn3','btnAll','btnNone','btnPpt','btnMp4','btnClearCache','btnClearAll']) $(id).disabled = busy;
+    $('btnStop').disabled = !(busy && (s.step === 'discover' || s.step === 'fetch'));
+    renderLog(s.lines || []);
+  } catch (e) {
+    if (lastText !== e.message) { appendLine('err', '连接本地服务失败：' + e.message); lastText = e.message; }
+  }
+}
+
+$('btn1').onclick = () => {
+  const url = $('url').value.trim();
+  if (!url) { alert('请先粘贴课程页地址'); return; }
+  run([{ cmd: 'init', args: ['--url', url] }]);
+};
+$('btn2').onclick = () => run([{ cmd: 'discover', args: [] }, { cmd: 'fetch', args: [] }]);
+$('btnStop').onclick = () => api('/api/stop', {}).catch((e) => appendLine('err', e.message));
+$('btn3').onclick = runDownload;
+$('btnAll').onclick = () => setPick(() => true);
+$('btnNone').onclick = () => setPick(() => false);
+$('btnPpt').onclick = () => setPick((i) => i.suffix === 'pptx');
+$('btnMp4').onclick = () => setPick((i) => ['mp4', 'm4v'].includes(i.suffix));
+$('btnOpen').onclick = () => api('/api/open', {}).catch((e) => alert(e.message));
+async function clearCache(all) {
+  const msg = all
+    ? '将删除本地登录态、检测结果以及全部已下载文件，且不可恢复。确定继续吗？'
+    : '将删除本地登录态与检测结果（已下载文件保留），之后需要重新扫码登录并检测。确定继续吗？';
+  if (!confirm(msg)) return;
+  try {
+    const r = await api('/api/clear-cache', { all });
+    $('url').value = '';
+    pick.ready = false;
+    pick.selected.clear();
+    pick.key = '';
+    appendLine('sys', r.failed && r.failed.length
+      ? `✓ 已清理 ${r.removed.length} 项，${r.failed.length} 项因被占用未删（请先关闭抓取用的浏览器窗口）`
+      : `✓ 缓存已清理（${r.removed.length} 项）`);
+    poll();
+  } catch (e) { appendLine('err', '清理失败：' + e.message); }
+}
+$('btnClearCache').onclick = () => clearCache(false);
+$('btnClearAll').onclick = () => clearCache(true);
+$('btnClear').onclick = () => api('/api/clear', {}).then(() => { $('log').innerHTML = ''; lastLines = 0; });
+$('btnQuit').onclick = () => api('/api/quit', {}).then(() => document.body.innerHTML = '<p style="padding:40px;text-align:center">已关闭，可以关掉这个窗口了。</p>');
+
+poll();
+setInterval(poll, 700);
+</script>
+</body>
+</html>

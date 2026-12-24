@@ -1,0 +1,37 @@
+{
+  "name": "ke-cang",
+  "version": "0.1.0",
+  "description": "Local course material archiver for authorized downloads, with no extra npm packages",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "ke-cang": "./bin/ke-cang.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "help": "node bin/ke-cang.mjs --help",
+    "ui": "node bin/harvest-ui.mjs"
+  },
+  "license": "MIT",
+  "keywords": [
+    "cdp",
+    "chrome-devtools-protocol",
+    "course",
+    "zhihuishu",
+    "education",
+    "archiver"
+  ],
+  "files": [
+    "bin",
+    "src",
+    "ui",
+    "adapters",
+    "docs/EXPERIENCE.md",
+    "start-ui.bat",
+    "clear-cache.bat",
+    "README.md",
+    "LICENSE"
+  ]
+}
