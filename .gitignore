@@ -1,0 +1,12 @@
+# 浏览器独立配置目录（含登录态，绝不提交）
+.browser-profile/
+.ui-profile/
+data/
+downloads/
+docs/HANDOVER.md
+*.tgz
+
+# 临时文件与依赖
+node_modules/
+*.part
+.DS_Store
